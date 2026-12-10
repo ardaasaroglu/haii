@@ -153,7 +153,7 @@ Haii was built in a private repository from 10 July 2026. This public copy was p
 
 The July squares on [my GitHub profile](https://github.com/ardaasaroglu) are this work. The code as it stood on 31 July has the fingerprint `134f4fb935c5af136e4b7a7d26feca367299947a`, and GitHub's own push log for it can be shown on request.
 
-In October 2026 Anthropic launched [Claude Duet](https://techcrunch.com/2026/10/22/claude-duet-app-is-anthropics-bet-on-agents/), a proactive agent that brings you proposed actions on cards and drafts email for your approval before anything is sent. Haii had that loop three months earlier, built by one product manager and Claude. It made zero revenue. It is still a proud moment.
+In October 2026 Anthropic launched [Claude Duet](https://techcrunch.com/2026/10/22/claude-duet-app-is-anthropics-bet-on-agents/), a proactive agent that brings you proposed actions on swipeable cards and drafts email for your approval before anything is sent. Haii had that loop three months earlier, built by one product manager and Claude. It made zero revenue. It is still a proud moment.
 
 ## Contributing
 
