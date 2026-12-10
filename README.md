@@ -141,6 +141,20 @@ A brief read aloud uses a voice your browser provides, and some browsers provide
 
 `CLAUDE.md` holds the invariants and the traps already hit in this codebase, for anyone working on it with a coding agent.
 
+## History
+
+Haii was built in a private repository from 10 July 2026. This public copy was published on 14 October 2026 without that history, which holds private business documents.
+
+* **10 July 2026.** First version, with the card deck.
+* **13 July.** Swipe gestures.
+* **24 July.** A preview of what approving a card will do.
+* **26 July.** Five second undo.
+* **3 August.** Email cards become real Gmail drafts.
+
+The July squares on [my GitHub profile](https://github.com/ardaasaroglu) are this work. The code as it stood on 31 July has the fingerprint `134f4fb935c5af136e4b7a7d26feca367299947a`, and GitHub's own push log for it can be shown on request.
+
+In October 2026 Anthropic launched [Claude Duet](https://techcrunch.com/2026/10/22/claude-duet-app-is-anthropics-bet-on-agents/), a proactive agent that brings you proposed actions on cards and drafts email for your approval before anything is sent. Haii had that loop three months earlier, built by one product manager and Claude. It made zero revenue. It is still a proud moment.
+
 ## Contributing
 
 Small, focused changes are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first. To report a security problem, see [SECURITY.md](SECURITY.md). If Haii is useful to you, a star or an [issue](https://github.com/ardaasaroglu/haii/issues) about a rough edge both help.
